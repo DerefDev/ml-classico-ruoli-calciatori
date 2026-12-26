@@ -24,6 +24,14 @@ Il notebook prevede il ruolo di un calciatore (`GK` portiere, `DF` difensore, `M
 - **Dataset usato:** [DerefDev/top5-football-dataset → `data/processed`](https://github.com/DerefDev/top5-football-dataset/tree/master/data/processed), il mio fork con la versione pulita per la classificazione dei ruoli: 1.041 giocatori della stagione 2025/26, 20 feature e l'etichetta `pos`. README e rapporto di preprocessing sono nella stessa cartella.
 - **Dataset originale:** [m-mahadi/top5-football-dataset](https://github.com/m-mahadi/top5-football-dataset), che unisce le statistiche FBref, Understat e SofaScore dei cinque principali campionati europei.
 
+## Link utili
+
+| Risorsa | Link |
+|---|---|
+| Il mio fork del dataset, cartella con la versione pulita (`data/processed`) | https://github.com/DerefDev/top5-football-dataset/tree/master/data/processed |
+| Dataset originale | https://github.com/m-mahadi/top5-football-dataset |
+| Questa repository (notebook `.ipynb`) | https://github.com/DerefDev/ml-classico-ruoli-calciatori |
+
 ## Come eseguirlo
 
 Clicca sul badge **Open in Colab** e poi *Runtime → Esegui tutto*. Le librerie necessarie (pandas, numpy, matplotlib, seaborn, scikit-learn) sono già presenti in Colab.
